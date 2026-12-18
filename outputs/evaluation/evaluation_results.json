@@ -1,0 +1,67 @@
+{
+  "metric_definition": "MSE is the mean squared pixel difference over all 400 images and 4096 pixels per image; RMSE is its square root.",
+  "evaluation_scope": "In-sample reconstruction of the complete Olivetti dataset.",
+  "component_results": {
+    "10": {
+      "pca_mse": 0.006621539856723764,
+      "pca_rmse": 0.08137284471323197,
+      "pca_cumulative_explained_variance": 0.6563389863674381,
+      "ica_mse": 0.006621539856723764,
+      "ica_rmse": 0.08137284471323197,
+      "ica_converged": true,
+      "ica_iterations": 364,
+      "absolute_mse_difference": 0.0,
+      "max_absolute_reconstruction_difference": 9.103828801926284e-15
+    },
+    "25": {
+      "pca_mse": 0.003978940850775924,
+      "pca_rmse": 0.06307884630187781,
+      "pca_cumulative_explained_variance": 0.793491109991108,
+      "ica_mse": 0.003978940850775923,
+      "ica_rmse": 0.06307884630187781,
+      "ica_converged": true,
+      "ica_iterations": 29,
+      "absolute_mse_difference": 8.673617379884035e-19,
+      "max_absolute_reconstruction_difference": 2.0317081350640365e-14
+    },
+    "50": {
+      "pca_mse": 0.002431461878431431,
+      "pca_rmse": 0.049309855794064446,
+      "pca_cumulative_explained_variance": 0.8738059919850545,
+      "ica_mse": 0.0024314618784314307,
+      "ica_rmse": 0.049309855794064446,
+      "ica_converged": true,
+      "ica_iterations": 23,
+      "absolute_mse_difference": 4.336808689942018e-19,
+      "max_absolute_reconstruction_difference": 3.7692071686024065e-14
+    },
+    "100": {
+      "pca_mse": 0.0012455923031555439,
+      "pca_rmse": 0.03529294976557703,
+      "pca_cumulative_explained_variance": 0.9353531772461232,
+      "ica_mse": 0.0012455923031555439,
+      "ica_rmse": 0.03529294976557703,
+      "ica_converged": true,
+      "ica_iterations": 30,
+      "absolute_mse_difference": 0.0,
+      "max_absolute_reconstruction_difference": 3.0531133177191805e-14
+    },
+    "200": {
+      "pca_mse": 0.0004036342122689038,
+      "pca_rmse": 0.020090649871741428,
+      "pca_cumulative_explained_variance": 0.9790511957148067,
+      "ica_mse": 0.0004036342122689037,
+      "ica_rmse": 0.020090649871741424,
+      "ica_converged": true,
+      "ica_iterations": 40,
+      "absolute_mse_difference": 5.421010862427522e-20,
+      "max_absolute_reconstruction_difference": 3.452793606584237e-14
+    }
+  },
+  "limitations": [
+    "The dataset is small and low-resolution, with repeated images of the same 40 subjects.",
+    "Reconstructions are evaluated on the same images used to fit the transforms; this measures representation error, not generalization to unseen faces.",
+    "Pixelwise MSE does not fully capture perceived identity, detail, or visual quality.",
+    "PCA orders components by variance; ICA components have arbitrary order and sign and do not have an ordered explained-variance curve."
+  ]
+}

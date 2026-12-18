@@ -1,0 +1,365 @@
+{
+  "dataset_shape": [
+    400,
+    64,
+    64
+  ],
+  "comparison_note": "Median fit-only wall time over 5 runs after a warm-up with one BLAS thread; PCA and ICA use identical flattened data and component counts.",
+  "software_versions": {
+    "python_numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.10.0"
+  },
+  "timing_settings": {
+    "pca_solvers_timed": [
+      "full",
+      "randomized",
+      "covariance_eigh"
+    ],
+    "covariance_eigh_measured_at_components": 50,
+    "covariance_eigh_reused_across_component_counts": true,
+    "fastica_note": "FastICA fit time includes its internal whitening decomposition, so it is not a pure iteration cost.",
+    "warmup_runs_per_method_and_dimension": 1,
+    "measured_runs": 5,
+    "blas_threads": 1,
+    "timed_operation": "fit only; excludes model construction, transform, inverse transform, and plotting"
+  },
+  "component_results": {
+    "10": {
+      "pca_cumulative_explained_variance": 0.656338986367438,
+      "pca_mse": 0.006621539856723762,
+      "pca_rmse": 0.08137284471323196,
+      "ica_mse": 0.006621539856723764,
+      "ica_rmse": 0.08137284471323197,
+      "max_absolute_reconstruction_difference": 1.0880185641326534e-14,
+      "dimensions_retained": 10,
+      "original_pixel_dimensions": 4096,
+      "compression_factor": 409.6,
+      "dimension_reduction_percent": 99.755859375,
+      "ica_converged": true,
+      "ica_iterations": 472
+    },
+    "25": {
+      "pca_cumulative_explained_variance": 0.793491109991108,
+      "pca_mse": 0.003978940850775923,
+      "pca_rmse": 0.06307884630187781,
+      "ica_mse": 0.003978940850775923,
+      "ica_rmse": 0.06307884630187781,
+      "max_absolute_reconstruction_difference": 1.3766765505351941e-14,
+      "dimensions_retained": 25,
+      "original_pixel_dimensions": 4096,
+      "compression_factor": 163.84,
+      "dimension_reduction_percent": 99.3896484375,
+      "ica_converged": true,
+      "ica_iterations": 29
+    },
+    "50": {
+      "pca_cumulative_explained_variance": 0.8738059919850545,
+      "pca_mse": 0.002431461878431431,
+      "pca_rmse": 0.049309855794064446,
+      "ica_mse": 0.002431461878431431,
+      "ica_rmse": 0.049309855794064446,
+      "max_absolute_reconstruction_difference": 1.9539925233402755e-14,
+      "dimensions_retained": 50,
+      "original_pixel_dimensions": 4096,
+      "compression_factor": 81.92,
+      "dimension_reduction_percent": 98.779296875,
+      "ica_converged": true,
+      "ica_iterations": 23
+    },
+    "100": {
+      "pca_cumulative_explained_variance": 0.9353531772461231,
+      "pca_mse": 0.0012455923031555439,
+      "pca_rmse": 0.03529294976557703,
+      "ica_mse": 0.0012455923031555439,
+      "ica_rmse": 0.03529294976557703,
+      "max_absolute_reconstruction_difference": 3.175237850427948e-14,
+      "dimensions_retained": 100,
+      "original_pixel_dimensions": 4096,
+      "compression_factor": 40.96,
+      "dimension_reduction_percent": 97.55859375,
+      "ica_converged": true,
+      "ica_iterations": 30
+    },
+    "200": {
+      "pca_cumulative_explained_variance": 0.9790511957148066,
+      "pca_mse": 0.0004036342122689037,
+      "pca_rmse": 0.020090649871741424,
+      "ica_mse": 0.0004036342122689037,
+      "ica_rmse": 0.020090649871741424,
+      "max_absolute_reconstruction_difference": 5.0737192225369654e-14,
+      "dimensions_retained": 200,
+      "original_pixel_dimensions": 4096,
+      "compression_factor": 20.48,
+      "dimension_reduction_percent": 95.1171875,
+      "ica_converged": true,
+      "ica_iterations": 40
+    }
+  },
+  "fit_performance": {
+    "10": {
+      "pca_fit_seconds": 0.8050194999996165,
+      "ica_fit_seconds": 1.4268642000024556,
+      "pca_fit_seconds_by_run": [
+        0.6641168000023754,
+        0.7723177999978361,
+        1.1354877000012493,
+        1.374119600000995,
+        0.8050194999996165
+      ],
+      "pca_by_solver": {
+        "full": {
+          "median": 0.8050194999996165,
+          "runs": [
+            0.6641168000023754,
+            0.7723177999978361,
+            1.1354877000012493,
+            1.374119600000995,
+            0.8050194999996165
+          ]
+        },
+        "randomized": {
+          "median": 0.18058389999714564,
+          "runs": [
+            0.16550420000203303,
+            0.18624030000137282,
+            0.18058389999714564,
+            0.1645998000021791,
+            0.23945520000052056
+          ]
+        },
+        "covariance_eigh": {
+          "median": 41.75894640000115,
+          "runs": [
+            41.75894640000115,
+            41.757161800000176,
+            51.86005049999949,
+            29.658589500002563,
+            46.65810330000022
+          ],
+          "measured_at_components": 50
+        }
+      },
+      "ica_fit_seconds_by_run": [
+        1.0048343000016757,
+        0.99454440000045,
+        2.5837529999989783,
+        1.4268642000024556,
+        2.864537900000869
+      ]
+    },
+    "25": {
+      "pca_fit_seconds": 0.24769599999854108,
+      "ica_fit_seconds": 0.20902819999901112,
+      "pca_fit_seconds_by_run": [
+        1.1823774999975285,
+        0.3605893999992986,
+        0.24769599999854108,
+        0.24378069999875152,
+        0.245538300001499
+      ],
+      "pca_by_solver": {
+        "full": {
+          "median": 0.24769599999854108,
+          "runs": [
+            1.1823774999975285,
+            0.3605893999992986,
+            0.24769599999854108,
+            0.24378069999875152,
+            0.245538300001499
+          ]
+        },
+        "randomized": {
+          "median": 0.08526079999865033,
+          "runs": [
+            0.09199559999979101,
+            0.08889110000018263,
+            0.08381649999864749,
+            0.08400439999968512,
+            0.08526079999865033
+          ]
+        },
+        "covariance_eigh": {
+          "median": 41.75894640000115,
+          "runs": [
+            41.75894640000115,
+            41.757161800000176,
+            51.86005049999949,
+            29.658589500002563,
+            46.65810330000022
+          ],
+          "measured_at_components": 50
+        }
+      },
+      "ica_fit_seconds_by_run": [
+        0.19955470000058995,
+        0.20201950000046054,
+        0.20902819999901112,
+        0.41595090000191703,
+        0.5933766000016476
+      ]
+    },
+    "50": {
+      "pca_fit_seconds": 0.6972927000024356,
+      "ica_fit_seconds": 1.2533748999994714,
+      "pca_fit_seconds_by_run": [
+        0.6157406999991508,
+        0.6285012000007555,
+        0.7201110999994853,
+        0.6972927000024356,
+        0.7138489999997546
+      ],
+      "pca_by_solver": {
+        "full": {
+          "median": 0.6972927000024356,
+          "runs": [
+            0.6157406999991508,
+            0.6285012000007555,
+            0.7201110999994853,
+            0.6972927000024356,
+            0.7138489999997546
+          ]
+        },
+        "randomized": {
+          "median": 0.6343979000012041,
+          "runs": [
+            0.26458500000080676,
+            0.5803797000007762,
+            0.709091200002149,
+            0.7507781000022078,
+            0.6343979000012041
+          ]
+        },
+        "covariance_eigh": {
+          "median": 41.75894640000115,
+          "runs": [
+            41.75894640000115,
+            41.757161800000176,
+            51.86005049999949,
+            29.658589500002563,
+            46.65810330000022
+          ],
+          "measured_at_components": 50
+        }
+      },
+      "ica_fit_seconds_by_run": [
+        1.4583950000014738,
+        2.117589000001317,
+        0.8658980000000156,
+        1.2533748999994714,
+        1.0390321999984735
+      ]
+    },
+    "100": {
+      "pca_fit_seconds": 1.1873526999988826,
+      "ica_fit_seconds": 1.5173118999991857,
+      "pca_fit_seconds_by_run": [
+        0.6666900000018359,
+        0.7015936000025249,
+        1.1873526999988826,
+        1.2351378999992448,
+        1.482441000000108
+      ],
+      "pca_by_solver": {
+        "full": {
+          "median": 1.1873526999988826,
+          "runs": [
+            0.6666900000018359,
+            0.7015936000025249,
+            1.1873526999988826,
+            1.2351378999992448,
+            1.482441000000108
+          ]
+        },
+        "randomized": {
+          "median": 0.9964662000020326,
+          "runs": [
+            0.9964662000020326,
+            0.7773966000022483,
+            0.9228237999996054,
+            1.3098176999992575,
+            1.016119100000651
+          ]
+        },
+        "covariance_eigh": {
+          "median": 41.75894640000115,
+          "runs": [
+            41.75894640000115,
+            41.757161800000176,
+            51.86005049999949,
+            29.658589500002563,
+            46.65810330000022
+          ],
+          "measured_at_components": 50
+        }
+      },
+      "ica_fit_seconds_by_run": [
+        2.1733687999985705,
+        1.6208095000001776,
+        1.425209699998959,
+        0.9259951000021829,
+        1.5173118999991857
+      ]
+    },
+    "200": {
+      "pca_fit_seconds": 1.016401599998062,
+      "ica_fit_seconds": 3.1324977000003855,
+      "pca_fit_seconds_by_run": [
+        1.016401599998062,
+        1.2103553999986616,
+        1.381900600001245,
+        0.5309832999992068,
+        0.26267509999888716
+      ],
+      "pca_by_solver": {
+        "full": {
+          "median": 1.016401599998062,
+          "runs": [
+            1.016401599998062,
+            1.2103553999986616,
+            1.381900600001245,
+            0.5309832999992068,
+            0.26267509999888716
+          ]
+        },
+        "randomized": {
+          "median": 0.9103209999993851,
+          "runs": [
+            0.3246190999998362,
+            0.9071874999972351,
+            0.9103209999993851,
+            1.6367151999984344,
+            1.7850031000016315
+          ]
+        },
+        "covariance_eigh": {
+          "median": 41.75894640000115,
+          "runs": [
+            41.75894640000115,
+            41.757161800000176,
+            51.86005049999949,
+            29.658589500002563,
+            46.65810330000022
+          ],
+          "measured_at_components": 50
+        }
+      },
+      "ica_fit_seconds_by_run": [
+        3.1324977000003855,
+        4.851245999998355,
+        2.4096796000012546,
+        2.2228656000006595,
+        3.6204268999972555
+      ]
+    }
+  },
+  "whitening_experiment": {
+    "retained_dimensions": 50,
+    "retained_pca_variance_min": 0.1621786857275301,
+    "retained_pca_variance_max": 18.84017579556044,
+    "retained_pca_variance_condition_number": 116.16924697005538,
+    "whitened_score_covariance_diagonal_min": 0.9999999999999962,
+    "whitened_score_covariance_diagonal_max": 1.0000000000000016,
+    "note": "PCA whitening is shown as a scale-conditioning diagnostic. Correlation near zero after whitening is expected by construction and is not evidence that FastICA found independent sources."
+  }
+}

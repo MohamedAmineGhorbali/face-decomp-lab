@@ -1,0 +1,53 @@
+{
+  "dataset_shape": [
+    400,
+    64,
+    64
+  ],
+  "flattened_data_shape": [
+    400,
+    4096
+  ],
+  "method": "sklearn.decomposition.FastICA",
+  "parameters": {
+    "algorithm": "parallel",
+    "whiten": "unit-variance",
+    "nonlinearity": "logcosh",
+    "max_iter": 1000,
+    "tol": 0.001,
+    "random_state": 0
+  },
+  "component_results": {
+    "10": {
+      "mse": 0.006621539856723764,
+      "rmse": 0.08137284471323197,
+      "converged": true,
+      "iterations": 364
+    },
+    "25": {
+      "mse": 0.003978940850775923,
+      "rmse": 0.06307884630187781,
+      "converged": true,
+      "iterations": 29
+    },
+    "50": {
+      "mse": 0.0024314618784314307,
+      "rmse": 0.049309855794064446,
+      "converged": true,
+      "iterations": 23
+    },
+    "100": {
+      "mse": 0.0012455923031555439,
+      "rmse": 0.03529294976557703,
+      "converged": true,
+      "iterations": 30
+    },
+    "200": {
+      "mse": 0.0004036342122689037,
+      "rmse": 0.020090649871741424,
+      "converged": true,
+      "iterations": 40
+    }
+  },
+  "component_visualization": "The displayed pixel-space basis patterns are rows of FastICA mixing_. Per-image source activations are the quantities FastICA treats as independent in this samples-by-pixels layout."
+}
